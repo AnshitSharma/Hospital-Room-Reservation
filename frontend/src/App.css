@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f5f8fb;
+  color: #172f46;
+  font: 16px/1.5 "Segoe UI", sans-serif;
+}
+
+main { width: min(940px, 92%); margin: 7vh auto; }
+header, .rooms, .controls { display: flex; gap: 18px; }
+header { align-items: center; margin-bottom: 42px; }
+.cross {
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border-radius: 14px;
+  background: linear-gradient(white,white) center / 26px 8px no-repeat,
+              linear-gradient(white,white) center / 8px 26px no-repeat, #087c75;
+}
+h1, h2, h3 { margin: 0; line-height: 1.25; }
+h1 { font-size: clamp(24px, 4vw, 34px); letter-spacing: -1px; }
+h2 { font-size: 22px; letter-spacing: -.5px; }
+h3 { font-size: 17px; font-weight: 600; }
+.rooms { margin: 18px 0 30px; }
+article {
+  position: relative;
+  flex: 1;
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid #15345610;
+}
+.normal { background: #ddf5ee; color: #096558; }
+.oxygen { background: #dfedff; color: #215899; }
+.icu { background: #ece7ff; color: #594199; }
+article strong { display: block; font-size: 46px; line-height: 1.2; margin-top: 18px; }
+article span { font-size: 14px; }
+article img { position: absolute; right: 5%; bottom: 14%; width: 42%; max-width: 124px; }
+form {
+  background: white;
+  padding: 32px;
+  border: 1px solid #dfe7ed;
+  border-radius: 18px;
+  box-shadow: 0 5px 16px #233d5510;
+}
+p { color: #52687c; margin: 6px 0 26px; }
+label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+select, button { font: inherit; height: 50px; border-radius: 9px; cursor: pointer; }
+select { flex: 1; padding: 0 12px; background: white; border: 1px solid #aabac9; color: inherit; }
+button { background: #08766f; color: white; font-weight: 600; border: none; padding: 0 44px; }
+button:hover { background: #06635d; }
+button:disabled { opacity: .65; cursor: wait; }
+.success, .error { margin-top: 22px; padding: 16px; border-radius: 9px; }
+.success { background: #e3f7f0; color: #09564d; }
+.error { background: #fff0ec; color: #922d17; }
+b { display: block; margin-bottom: 4px; }
+
+@media (max-width: 760px) {
+  main { margin: 30px auto; }
+  header { margin-bottom: 26px; gap: 12px; }
+  .rooms, .controls { flex-direction: column; gap: 10px; }
+  article { padding: 14px 20px; }
+  article strong { display: inline-block; font-size: 30px; margin: 4px 8px 0 0; }
+  article img { width: 82px; bottom: 8%; }
+  form { padding: 20px; }
+  select { flex: auto; width: 100%; }
+}
